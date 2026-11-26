@@ -186,7 +186,26 @@ select option {
     flex-direction: column;
     overflow: auto;
     height: calc(100vh - 340px);
+    scrollbar-width: thin;
+    scrollbar-color: #525252 transparent;
     /* Sync with complete version height */
+}
+
+.transaction-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.transaction-list::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.transaction-list::-webkit-scrollbar-thumb {
+    background: #404040;
+    border-radius: 999px;
+}
+
+.transaction-list::-webkit-scrollbar-thumb:hover {
+    background: #737373;
 }
 
 .transaction-item {
